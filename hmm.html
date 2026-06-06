@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Marks Report</title>
+    <style>
+        /* Import a clean modern font */
+        @import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        h2 {
+            color: #333333;
+            font-size: 28px;
+            font-weight: 700;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        /* Container to handle the subtle shadow and rounding seen in the image */
+        .table-container {
+            width: 100%;
+            max-width: 1000px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-radius: 4px;
+            overflow: hidden;
+            background-color: #ffffff;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            text-align: center;
+        }
+
+        /* Header Styles */
+        th {
+            background-color: #007bff; /* Vibrant Blue */
+            color: #ffffff;
+            font-weight: 500;
+            padding: 14px 20px;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* Row and Cell Styles */
+        td {
+            padding: 12px 20px;
+            color: #333333;
+            font-size: 15px;
+            border-bottom: 1px solid #e9ecef;
+            vertical-align: middle;
+        }
+
+        /* Alternating Row Colors */
+        tbody tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+        tbody tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        /* Aligning names to the left can look cleaner, but matching the center-alignment from the image */
+        td.student-name {
+            text-transform: capitalize; /* Automatically handles casing variations like "ahmed Yusuf" */
+        }
+
+        /* Button Container Styling */
+        .action-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* Base Button Styling */
+        .btn {
+            padding: 6px 20px;
+            font-size: 14px;
+            font-weight: 500;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.1s ease;
+            min-width: 75px;
+        }
+
+        .btn:active {
+            transform: scale(0.97);
+        }
+
+        /* Edit Button (Green) */
+        .btn-edit {
+            background-color: #28a745;
+        }
+        .btn-edit:hover {
+            background-color: #218838;
+        }
+
+        /* Delete Button (Red) */
+        .btn-delete {
+            background-color: #dc3545;
+        }
+        .btn-delete:hover {
+            background-color: #c82333;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Marks Report</h2>
+
+    <div class="table-container">
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Math</th>
+                    <th>English</th>
+                    <th>Science</th>
+                    <th colspan="2">Button</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>C1240001</td>
+                    <td class="student-name">Ahmed Ali</td>
+                    <td>85</td>
+                    <td>90</td>
+                    <td>78</td>
+                    <td>
+                        <div class="action-buttons">
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>C1240002</td>
+                    <td class="student-name">Layla Noor</td>
+                    <td>92</td>
+                    <td>88</td>
+                    <td>95</td>
+                    <td>
+                        <div class="action-buttons">
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>C1240003</td>
+                    <td class="student-name">Sami Yusuf</td>
+                    <td>76</td>
+                    <td>81</td>
+                    <td>89</td>
+                    <td>
+                        <div class="action-buttons">
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+                <tr>
+                    <td>C1240043</td>
+                    <td class="student-name">ahmed Yusuf</td>
+                    <td>76</td>
+                    <td>81</td>
+                    <td>89</td>
+                    <td>
+                        <div class="action-buttons">
+                            <button class="btn btn-edit">Edit</button>
+                            <button class="btn btn-delete">Delete</button>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+</body>
+</html>
